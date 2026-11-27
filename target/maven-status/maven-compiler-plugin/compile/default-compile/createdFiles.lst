@@ -1,4 +1,4 @@
-com\juan\App.class
-com\juan\PrimaryController.class
-com\juan\SecondaryController.class
+com\juan\MainMenuController.class
+com\juan\LevelController.class
 module-info.class
+com\juan\App.class
