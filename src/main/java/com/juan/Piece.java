@@ -57,11 +57,11 @@ public class Piece extends ImageView {
         System.out.println("Cur Value\t: " + LevelController.Puzzle.curValue);
         System.out.println(" ");
 
-        // if (LevelController.Puzzle.curValue == LevelController.Puzzle.winValue) {
-        //     LevelController.complete.moveSubScene();
-        //     LevelController.next.moveSubScene();
-        //     LevelController.numLevel++;
-        // }
+        if (LevelController.Puzzle.curValue == LevelController.Puzzle.winValue) {
+            LevelController.complete.moveSubScene();
+            LevelController.next.moveSubScene();
+            numLevel++;
+        }
     }
 
     public void rotatePieceTransition() {

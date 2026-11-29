@@ -41,6 +41,8 @@ public class LevelController {
     public static final int GAME_WIDTH = TILE_SIZE * Puzzle.width;
     public static final int GAME_HEIGHT = TILE_SIZE * Puzzle.height;
 
+    private final static String FONT_PATH = "src/main/resources/com/juan/fonts/Minecraft.ttf";
+
     private PauseSubScene pause;
     static CompleteSubScene complete;
     static NextLvlSubScene next;
@@ -76,11 +78,11 @@ public class LevelController {
         gameScene = new Scene(gamePane, GAME_WIDTH + TILE_SIZE * 2, GAME_HEIGHT + TILE_SIZE * 3);
         gameStage = new Stage();
         gameStage.setScene(gameScene);
-        // createBackground();
-        // createPauseButton();
-        // createPauseSubScene();
-        // createCompleteSubScene();
-        // createNextLvlSubScene();
+        createBackground();
+        createPauseButton();
+        createPauseSubScene();
+        createCompleteSubScene();
+        createNextLvlSubScene();
     }
 
     public void createNewLevel(Stage menuStage) {
@@ -110,11 +112,11 @@ public class LevelController {
         label.setTextFill(Color.WHITE);
         label.setLayoutX(5);
         label.setLayoutY(5);
-        // try {
-        //     label.setFont(Font.loadFont(new FileInputStream(FONT_PATH),20));
-        // } catch (FileNotFoundException e) {
-        //     throw new RuntimeException(e);
-        // }
+        try {
+            label.setFont(Font.loadFont(new FileInputStream(FONT_PATH),20));
+        } catch (FileNotFoundException e) {
+            throw new RuntimeException(e);
+        }
         root.getChildren().add(label);
 
         Pane puzzle = new Pane();

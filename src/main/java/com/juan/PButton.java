@@ -12,7 +12,7 @@ import java.io.FileNotFoundException;
 
 public class PButton extends Button {
     
-    private final String FONT_PATH = "src/main/resources/com/juan/Minecraft.ttf";
+    private final String FONT_PATH = "src/main/resources/com/juan/fonts/Minecraft.ttf";
     private final String BUTTON_PRESSED_STYLE = "-fx-background-color: transparent; -fx-text-fill: white";
     private final String BUTTON_FREE_STYLE = "-fx-background-color: transparent; -fx-text-fill: #acacac";
 
